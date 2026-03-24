@@ -1,0 +1,36 @@
+:root {
+  --bg-main: #f3f8f4;
+  --surface: #ffffff;
+  --surface-soft: #f6faf7;
+  --text-main: #122126;
+  --text-muted: #51646b;
+  --border: #d5e2dd;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --warning: #b45309;
+  --danger: #b42318;
+  --shadow: 0 12px 28px rgba(10, 44, 39, 0.12);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--text-main);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 20% 12%, rgba(15, 118, 110, 0.15), transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(20, 184, 166, 0.15), transparent 40%),
+    var(--bg-main);
+  min-height: 100vh;
+}
+
+#root {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+}

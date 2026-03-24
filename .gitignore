@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+resume-builder/node_modules/
+
+# Build output
+dist/
+resume-builder/dist/
+
+# Environment files (keep examples only)
+.env
+.env.*
+!.env.example
+backend/.env
+resume-builder/.env
+
+# Local DB / generated files
+backend/data/
+backend/storage/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
